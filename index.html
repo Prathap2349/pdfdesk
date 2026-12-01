@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="PDF Workspace Pro — Private, 100% client-side PDF toolkit. Merge, split, organize, compress, convert, edit, and protect PDFs on your device. Files never leave your device.">
+<meta name="description" content="PDFDesk — Private, 100% client-side PDF toolkit. Merge, split, organize, compress, convert, edit, and protect PDFs on your device. Files never leave your device.">
 <meta name="theme-color" content="#0A0A09">
-<meta property="og:title" content="PDF Workspace Pro — Private Client-Side PDF Suite">
+<meta property="og:title" content="PDFDesk — Private Client-Side PDF Suite">
 <meta property="og:description" content="Merge, split, compress, edit, convert, and protect PDFs locally in your browser. Files never leave your device.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="PDF Workspace Pro">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C0A15C' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='22' height='22' x='1' y='1' rx='5' fill='%230A0A09' stroke='%23A88743'/%3E%3Cpath d='M14 4H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9z'/%3E%3Cpolyline points='14 4 14 9 19 9'/%3E%3C/svg%3E">
-<link rel="manifest" id="pwaManifestLink" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22PDF%20Workspace%20Pro%22%2C%22short_name%22%3A%22PDF%20Pro%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230A0A09%22%2C%22theme_color%22%3A%22%23A88743%22%2C%22description%22%3A%22Private%20client-side%20PDF%20toolkit.%20Files%20never%20leave%20your%20device.%22%7D">
-<title>PDF Workspace Pro — The Ultimate Private, Client-Side PDF Engineering Suite</title>
+<meta property="og:site_name" content="PDFDesk">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%3E%3Crect%20x%3D%221.5%22%20y%3D%221.5%22%20width%3D%2229%22%20height%3D%2229%22%20rx%3D%227.5%22%20fill%3D%22%2314120E%22%20stroke%3D%22%23C0A15C%22%20stroke-width%3D%221.6%22%2F%3E%3Cpath%20d%3D%22M9%208.5C9%207.67%209.67%207%2010.5%207H18.5L23%2011.5V23.5C23%2024.33%2022.33%2025%2021.5%2025H10.5C9.67%2025%209%2024.33%209%2023.5V8.5Z%22%20fill%3D%22%231F1D19%22%20stroke%3D%22%23D9C48F%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M18%207V12H23%22%20stroke%3D%22%23C0A15C%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M12.5%2019.5V14.5H15C16.25%2014.5%2017%2015.2%2017%2016.25C17%2017.3%2016.25%2018%2015%2018H12.5%22%20stroke%3D%22%23F1EEE6%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%2212.5%22%20y1%3D%2221.5%22%20x2%3D%2219.5%22%20y2%3D%2221.5%22%20stroke%3D%22%23A88743%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="manifest" id="pwaManifestLink" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22PDFDesk%22%2C%22short_name%22%3A%22PDFDesk%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230A0A09%22%2C%22theme_color%22%3A%22%23A88743%22%2C%22description%22%3A%22Private%20client-side%20PDF%20toolkit.%20Files%20never%20leave%20your%20device.%22%7D">
+<title>PDFDesk — Private Client-Side PDF Suite</title>
 <script>
   // Applied before first paint so there's no flash of the wrong theme.
   (function(){
@@ -2495,12 +2495,12 @@ main > section:not([hidden]) {
   width: 38px;
   height: 38px;
   border-radius: 9px;
-  background: var(--color-accent);
+  background: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
-  box-shadow: 0 0 20px rgba(192, 161, 92, 0.4), 0 4px 10px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
   flex-shrink: 0;
 }
 .snav-btn {
@@ -4100,7 +4100,7 @@ textarea:focus {
 <body>
 <noscript>
   <div style="background:#450A0A;color:#FEE2E2;padding:16px 24px;text-align:center;font-family:system-ui,sans-serif;border-bottom:2px solid #EF4444;">
-    <strong>JavaScript is required.</strong> PDF Workspace Pro processes all PDF files locally in your browser using JavaScript — please enable JavaScript to use the application.
+    <strong>JavaScript is required.</strong> PDFDesk processes all PDF files locally in your browser using JavaScript — please enable JavaScript to use the application.
   </div>
 </noscript>
 
@@ -4110,15 +4110,16 @@ textarea:focus {
   <aside class="app-sidebar" id="appSidebar">
     <div class="sidebar-brand" id="sidebarBrand" role="button" tabindex="0" title="Go to Dashboard" style="cursor:pointer;">
       <div class="brand-badge-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-          <polyline points="14 2 14 8 20 8"/>
-          <path d="M9 13v4"/>
-          <path d="M9 13h2.5a1.5 1.5 0 0 0 0-3H9"/>
+        <svg width="36" height="36" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="29" height="29" rx="7.5" fill="#14120E" stroke="#C0A15C" stroke-width="1.6"/>
+          <path d="M9 8.5C9 7.67 9.67 7 10.5 7H18.5L23 11.5V23.5C23 24.33 22.33 25 21.5 25H10.5C9.67 25 9 24.33 9 23.5V8.5Z" fill="#1F1D19" stroke="#D9C48F" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M18 7V12H23" stroke="#C0A15C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12.5 19.5V14.5H15C16.25 14.5 17 15.2 17 16.25C17 17.3 16.25 18 15 18H12.5" stroke="#F1EEE6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="12.5" y1="21.5" x2="19.5" y2="21.5" stroke="#A88743" stroke-width="1.5" stroke-linecap="round"/>
         </svg>
       </div>
       <div class="brand-meta">
-        <div class="brand-title-pro">PDF Workspace <span class="badge-pro">PRO</span></div>
+        <div class="brand-title-pro">PDFDesk <span class="badge-pro">PRO</span></div>
         <div class="brand-sub-pro">High-Performance &amp; Private</div>
       </div>
     </div>
@@ -4228,7 +4229,7 @@ textarea:focus {
         </button>
         <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Navigation"><svg class="svg-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></button>
         <div class="breadcrumb" id="headerBreadcrumb">
-          <span class="bc-section">PDF Workspace Pro</span>
+          <span class="bc-section">PDFDesk</span>
           <span class="bc-sep">/</span>
           <span class="bc-current" id="headerCurrentSection">Dashboard</span>
         </div>
@@ -4354,7 +4355,16 @@ textarea:focus {
     <div class="hero-badge-pill" style="display:inline-flex;margin-bottom:12px;">
       <span class="shield-dot"></span> 100% Private Client-Side PDF Tools
     </div>
-    <h1 style="font-size:28px;font-weight:700;margin:0 0 8px;">PDF Workspace <span class="gradient-text">Pro</span></h1>
+    <div style="display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:0 0 8px;">
+      <svg width="36" height="36" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="29" height="29" rx="7.5" fill="#14120E" stroke="#C0A15C" stroke-width="1.6"/>
+          <path d="M9 8.5C9 7.67 9.67 7 10.5 7H18.5L23 11.5V23.5C23 24.33 22.33 25 21.5 25H10.5C9.67 25 9 24.33 9 23.5V8.5Z" fill="#1F1D19" stroke="#D9C48F" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M18 7V12H23" stroke="#C0A15C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12.5 19.5V14.5H15C16.25 14.5 17 15.2 17 16.25C17 17.3 16.25 18 15 18H12.5" stroke="#F1EEE6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="12.5" y1="21.5" x2="19.5" y2="21.5" stroke="#A88743" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      <h1 style="font-size:28px;font-weight:700;margin:0;">PDFDesk <span class="gradient-text">Pro</span></h1>
+    </div>
     <p style="font-size:14.5px;color:var(--color-text-secondary);max-width:580px;margin:0 auto 20px;line-height:1.5;">Select a PDF tool below to get started. All documents are processed securely on your device and are never uploaded to any server.</p>
 
     <div class="home-stats-row">
@@ -6276,7 +6286,7 @@ textarea:focus {
   <div class="tour-overlay" id="tourOverlay" role="dialog" aria-modal="true" aria-labelledby="tourTitle">
     <div class="tour-card">
       <div class="tour-step-pill" id="tourStepPill">Step 1 of 3</div>
-      <h3 class="tour-title" id="tourTitle">Welcome to PDF Workspace Pro</h3>
+      <h3 class="tour-title" id="tourTitle">Welcome to PDFDesk</h3>
       <p class="tour-desc" id="tourDesc">Pick any tool from the sidebar or drop PDFs and images straight onto the workspace to get started.</p>
       <div class="tour-dots" id="tourDots">
         <span class="tour-dot active"></span><span class="tour-dot"></span><span class="tour-dot"></span>
@@ -10344,7 +10354,7 @@ textarea:focus {
         const kwList = mdKeywords.value.split(',').map(s=>sanitizeWinAnsi(s.trim())).filter(Boolean);
         merged.setKeywords(kwList);
       }
-      merged.setProducer('PDF Workspace Pro (Client-Side)');
+      merged.setProducer('PDFDesk (Client-Side)');
     } catch(metaErr){
       console.warn('Metadata assignment error:', metaErr);
     }
@@ -13368,7 +13378,7 @@ textarea:focus {
         const cleanDoc = await PDFLib.PDFDocument.create();
         const copied = await cleanDoc.copyPages(doc, doc.getPageIndices());
         copied.forEach(p => cleanDoc.addPage(p));
-        cleanDoc.setProducer('PDF Workspace Pro (Self-Repair Engine)');
+        cleanDoc.setProducer('PDFDesk (Self-Repair Engine)');
 
         repairDocBytes = await cleanDoc.save({ useObjectStreams: true });
         batchRepairLog.textContent += ' Structural parsing and object catalog re-serialized.\n'
@@ -14583,7 +14593,7 @@ textarea:focus {
         const fontReg = await doc.embedFont(PDFLib.StandardFonts.Helvetica);
         for(let p = 1; p <= 2; p++){
           const page = doc.addPage([595, 842]);
-          page.drawText('PDF Workspace Pro — Sample Page ' + p, { x: 56, y: 760, size: 20, font, color: PDFLib.rgb(0.66, 0.53, 0.26) });
+          page.drawText('PDFDesk — Sample Page ' + p, { x: 56, y: 760, size: 20, font, color: PDFLib.rgb(0.66, 0.53, 0.26) });
           page.drawText('Generated 100% locally in your browser. Files never leave your device.', { x: 56, y: 725, size: 12, font: fontReg, color: PDFLib.rgb(0.25, 0.25, 0.25) });
         }
         const bytes = await doc.save();
