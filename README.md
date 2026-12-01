@@ -4,7 +4,7 @@ A fast, private, **100% client-side** PDF toolkit in a single standalone HTML fi
 
 ## Live Deployment
 - **GitHub Pages:** `https://prathap2349.github.io/pdfdesk/`
-- **Local Usage:** Double-click `index.html` (or `pdf-merge-desk.html`) in any modern browser.
+- **Local Usage:** Double-click `index.html` in any modern browser.
 
 ---
 
